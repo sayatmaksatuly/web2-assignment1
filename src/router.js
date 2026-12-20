@@ -2,7 +2,7 @@
 
 const handlers = require('./handlers');
 
-const BASE = '/api/tasks';
+const { BASE_PATH: BASE } = require('./config');
 
 // Each route: method -> handler, grouped by path pattern.
 // Returns { handler, params } or { allowed } (path known, method not) or null.
