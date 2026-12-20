@@ -94,7 +94,3 @@ postman/          Postman collection (v2.1)
 ## Testing
 
 Import `postman/assignment1.postman_collection.json` into Postman. It has the 7 endpoint requests and 4 error cases (invalid JSON, validation error, 404, 405). Run the server first; the collection uses `{{baseUrl}}` (default `http://localhost:3000`) and saves the id of the created task automatically.
-
-## AI usage statement
-
-I used Claude (Anthropic) as a coding assistant, which my instructor allowed for this assignment. Claude generated the code in `src/`, the sample data, this README and the Postman collection from the assignment text. I created the GitHub repository and the Git history, and I test and study the code in order to explain and modify it during the defense.
