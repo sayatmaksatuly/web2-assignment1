@@ -1,5 +1,5 @@
 {
-  "name": "assignment1-surname",
+  "name": "assignment1-maksatuly",
   "version": "1.0.0",
   "description": "Tasks JSON API in pure Node.js",
   "main": "src/server.js",
