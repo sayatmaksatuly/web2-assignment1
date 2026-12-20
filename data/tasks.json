@@ -1,0 +1,7 @@
+[
+  { "id": "0b6f7d3e-1a52-4c1b-8e2a-3d9a1f4c0001", "title": "Read Node.js http docs", "description": "Focus on IncomingMessage and ServerResponse", "status": "done", "dueDate": "2027-01-10", "createdAt": "2027-01-05T09:00:00.000Z", "updatedAt": "2027-01-08T12:30:00.000Z" },
+  { "id": "0b6f7d3e-1a52-4c1b-8e2a-3d9a1f4c0002", "title": "Design API routes", "description": "List endpoints and status codes", "status": "done", "dueDate": "2027-01-12", "createdAt": "2027-01-06T10:00:00.000Z", "updatedAt": "2027-01-09T15:00:00.000Z" },
+  { "id": "0b6f7d3e-1a52-4c1b-8e2a-3d9a1f4c0003", "title": "Implement validation", "description": "Collect all errors, not only the first", "status": "in-progress", "dueDate": "2027-01-18", "createdAt": "2027-01-10T11:00:00.000Z", "updatedAt": "2027-01-14T16:20:00.000Z" },
+  { "id": "0b6f7d3e-1a52-4c1b-8e2a-3d9a1f4c0004", "title": "Write Postman collection", "description": "7 endpoints and 4 error cases", "status": "todo", "dueDate": "2027-01-22", "createdAt": "2027-01-12T09:30:00.000Z", "updatedAt": "2027-01-12T09:30:00.000Z" },
+  { "id": "0b6f7d3e-1a52-4c1b-8e2a-3d9a1f4c0005", "title": "Prepare for defense", "description": "Event loop, streams, PUT vs PATCH", "status": "todo", "dueDate": "2027-01-25", "createdAt": "2027-01-13T14:00:00.000Z", "updatedAt": "2027-01-13T14:00:00.000Z" }
+]
